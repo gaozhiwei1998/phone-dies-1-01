@@ -1,6 +1,14 @@
 """Entry for make.fun competition u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29.
 
 Writes one phone-at-1% joke line to /output/entry.txt (gate: 160 characters).
+
+Why this line: at one percent a phone stops being a tool and starts
+being a witness. It shows the charger you ignored, the exit you
+should have taken, and the chain of small choices behind both.
+Dying mid-sentence is the part everyone has lived through, usually
+halfway through the one message that mattered. The honesty framing
+lets the phone judge its owner without a long setup. Short, visual,
+and over before the battery is.
 """
 import os
 
